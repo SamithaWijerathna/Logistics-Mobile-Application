@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "TZ Logistics",
+    "slug": "TZFinal",
+    "version": "1.6.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/logo3.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.samitha08.TZFinal",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "TZ Logistics allows users to submit proof by accessing the photos in their device's gallery. We require access to your photos to provide a seamless and convenient experience for submitting supporting evidence.For instance, when submitting proof for a task or request, you can easily choose relevant photos from your gallery to provide visual documentation. These photos serve as crucial evidence for verifying and validating your claims. Rest assured that the photos you select will only be used for the explicit purpose of substantiating your submissions within TZ Logistics We do not store or share these photos with any third parties."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo3.png",
+        "backgroundColor": "#ffffff"
+      },
+      "versionCode": 5,
+      "package": "com.samitha08.TZFinal"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "274ab415-734f-4ee8-a9ba-54e66e9c8ec4"
+      }
+    },
+    "plugins": [
+      "expo-build-properties",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static"
+          }
+        }
+      ]
+    ]
+  }
+}
